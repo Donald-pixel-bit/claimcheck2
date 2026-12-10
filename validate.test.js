@@ -1,9 +1,9 @@
 const test = require("node:test");
 const assert = require("node:assert");
-const { validationClaim } = require("./validate");
+const { validateClaim } = require("./validate");
 
 test("acceps a valid claim", () => {
-  assert.ok(validationClaim({ id: "CLM-123456", amount: 250 }).valid);
+  assert.ok(validateClaim({ id: "CLM-123456", amount: 250 }).valid);
 });
 
 test("rejects a bad id", () => {
